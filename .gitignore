@@ -1,0 +1,10 @@
+# Private author notes and drafts: never published
+gitignore/
+Network/
+Interview questions/
+
+# Obsidian and system files
+.obsidian/
+.trash/
+.DS_Store
+*.bak
