@@ -30,7 +30,7 @@ By the end of this lesson you can:
 | SSH keys with passphrases on Ubuntu Desktop and Windows (PuTTY and OpenSSH) | Every time you connect to a server |
 | An Ubuntu Desktop VM `lab-ubd-01` as your Linux workstation | Client for SSH, `scp` and later lessons |
 | An up-to-date server with `htop` and `curl` | Monitoring and troubleshooting tasks |
-| A `lesson-2-done` snapshot | A safe point to return to |
+| A `0L1-done` snapshot | A safe point to return to |
 | Updated network diagram and password database | Kept up to date for the whole course |
 
 ## Before you start
@@ -494,7 +494,7 @@ Ubuntu Desktop uses NetworkManager. In the GUI: **Settings → Network → ⚙ n
 
 ```bash
 nmcli connection show                       # connection names, e.g. "Wired connection 2"
-sudo nmcli connection modify "Wired connection 2" ipv4.method manual ipv4.addresses 192.168.56.20/24
+sudo nmcli connection modify "Wired connection 2" ipv4.method manual ipv4.addresses 192.168.56.11/24
 sudo nmcli connection up "Wired connection 2"
 nmcli device status
 ```
@@ -729,7 +729,7 @@ In lesson 0A1 you'll back up folders from one VM to another. Practise the tools 
 - [ ] You can open, edit, save and exit a file in both nano and vim
 - [ ] You copied files to the server with `scp` and `rsync`, using your key
 - [ ] Your network diagram and password database are updated
-- [ ] `lab-ubu-01` and `lab-ubd-01` have a `lesson-2-done` snapshot (take it after everything above works)
+- [ ] `lab-ubu-01` and `lab-ubd-01` have a `0L1-done` snapshot (take it after everything above works)
 
 ---
 

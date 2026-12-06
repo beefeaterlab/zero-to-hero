@@ -35,8 +35,8 @@ From "never created a VM" to a documented home lab with Linux and Windows machin
 |---|---|---|---|---|---|
 | 0C1 | [Virtualize Everything](0%20-%20Trainee/0C1%20Virtualize%20Everything.md) | **CLD** · NET · IAM · OPS | What virtualization is · hypervisor types · VirtualBox · installing Ubuntu Server and Windows 11 in VMs · VM network modes · snapshots and clones · lab naming scheme · password manager for the lab | Ubuntu and Windows VMs with SSH and RDP access, `clean-install` snapshots, lab document | 🚧 |
 | 0L1 | [Linux Basics: SSH, Packages, Network, Editors](0%20-%20Trainee/0L1%20Linux%20Basics.md) | **LIN** · AUT · SEC | How SSH works · password and key login · turning off password logins · `apt` install/update/remove · `ip a`, static IP with netplan · `nano` and `vim` · connecting from Windows | Key-only SSH, static IP on the Host-only network, an Ubuntu Desktop VM | 🚧 |
-| 0L2 | The Linux Command Line | **LIN** · MON | Filesystem tree (`/etc`, `/home`, `/var`) · absolute and relative paths · `ls`, `cd`, `cp`, `mv`, `rm`, `mkdir` · viewing files (`cat`, `less`, `head`, `tail`) · `find` · `man` and `--help` · users, `root` and `sudo` · pipes and redirection · `top` and `htop` | Cheat sheet of your own, a folder structure built from the command line | 📋 |
-| 0W1 | Windows Basics | **WIN** · MON | Windows editions · Settings vs Control Panel · local users and groups · administrator vs standard user · RDP settings and Network Level Authentication · Task Manager and Resource Monitor · where Windows keeps programs and user data | Local admin and standard user on the Windows VM, RDP for a non-admin user | 📋 |
+| 0L2 | [The Linux Command Line: Files, Pipes, Processes](0%20-%20Trainee/0L2%20The%20Linux%20Command%20Line.md) | **LIN** · MON | Filesystem tree (`/etc`, `/home`, `/var`) · absolute and relative paths · `ls`, `cd`, `cp`, `mv`, `rm`, `mkdir` · viewing files (`cat`, `less`, `head`, `tail`) · `find` · `man` and `--help` · users, `root` and `sudo` · pipes and redirection · `top` and `htop` | Cheat sheet of your own, a folder structure built from the command line, aliases, one-line pipelines for logs and disk space | 🚧 |
+| 0W1 | [Windows Basics: Accounts, Remote Desktop, Monitoring](0%20-%20Trainee/0W1%20Windows%20Basics.md) | **WIN** · MON · SEC | Windows editions · Settings vs Control Panel · local users and groups · administrator vs standard user · RDP settings and Network Level Authentication · Task Manager and Resource Monitor · where Windows keeps programs and user data | Static IP, standard user and separate admin account, RDP with NLA for a non-admin user, a performance baseline | 🚧 |
 | 0N1 | How Networks Work | **NET** | IP address, subnet mask, gateway, DNS server · public vs private addresses · your home router and Wi-Fi · what happens when you open a website · `ipconfig`/`ip a`, `ping`, `traceroute`/`tracert`, `nslookup` | A diagram of your home network and lab, traced from your laptop to a website | 📋 |
 | 0A1 | Your First Script and Your First Backup | **AUT** · MON | What a script is · shebang and `chmod +x` · variables and arguments · `tar` and `rsync` · why backups matter · the 3-2-1 rule · checking a backup | A Bash script that backs up a folder from one VM to another | 📋 |
 | 0S1 | Staying Safe | **SEC** · IAM | Strong passwords and passphrases · password managers · 2FA and authenticator apps · OS and app updates · phishing: how to spot it · antivirus and Windows Defender basics | 2FA on your own accounts, updates on all VMs, a phishing checklist | 📋 |
@@ -171,7 +171,7 @@ Every lesson of one track, from Trainee to Middle. Take them in this order to le
 ### L · Linux
 
 - **0L1** [Linux Basics: SSH, Packages, Network, Editors](0%20-%20Trainee/0L1%20Linux%20Basics.md)
-- **0L2** The Linux Command Line
+- **0L2** [The Linux Command Line: Files, Pipes, Processes](0%20-%20Trainee/0L2%20The%20Linux%20Command%20Line.md)
 - **1L1** Users, Groups and Permissions
 - **1L2** Services, Logs and Scheduled Tasks
 - **2L1** Storage: LVM and NFS
@@ -181,7 +181,7 @@ Every lesson of one track, from Trainee to Middle. Take them in this order to le
 
 ### W · Windows & Active Directory
 
-- **0W1** Windows Basics
+- **0W1** [Windows Basics: Accounts, Remote Desktop, Monitoring](0%20-%20Trainee/0W1%20Windows%20Basics.md)
 - **1W1** Build an Active Directory Domain
 - **1W2** Group Policy and File Shares
 - **2W1** Active Directory at Scale
@@ -256,7 +256,7 @@ Every lesson of one track, from Trainee to Middle. Take them in this order to le
 | 0C1 Virtualize Everything | ○ | ○ | ○ | ○ | ● | | | | ○ |
 | 0L1 Linux Basics | ● | | ○ | | | ○ | | ○ | |
 | 0L2 The Linux Command Line | ● | | | | | | ○ | | |
-| 0W1 Windows Basics | | ● | | | | | ○ | | |
+| 0W1 Windows Basics | | ● | ○ | ○ | | | ○ | ○ | |
 | 0N1 How Networks Work | | | ● | | | | | | |
 | 0A1 First Script and Backup | | | | | | ● | ○ | | |
 | 0S1 Staying Safe | | | | ○ | | | | ● | |
