@@ -37,11 +37,11 @@ From "never created a VM" to a documented home lab with Linux and Windows machin
 | 0L1 | [Linux Basics: SSH, Packages, Network, Editors](0%20-%20Trainee/0L1%20Linux%20Basics.md) | **LIN** · AUT · SEC | How SSH works · password and key login · turning off password logins · `apt` install/update/remove · `ip a`, static IP with netplan · `nano` and `vim` · connecting from Windows | Key-only SSH, static IP on the Host-only network, an Ubuntu Desktop VM | 🚧 |
 | 0L2 | [The Linux Command Line: Files, Pipes, Processes](0%20-%20Trainee/0L2%20The%20Linux%20Command%20Line.md) | **LIN** · MON | Filesystem tree (`/etc`, `/home`, `/var`) · absolute and relative paths · `ls`, `cd`, `cp`, `mv`, `rm`, `mkdir` · viewing files (`cat`, `less`, `head`, `tail`) · `find` · `man` and `--help` · users, `root` and `sudo` · pipes and redirection · `top` and `htop` | Cheat sheet of your own, a folder structure built from the command line, aliases, one-line pipelines for logs and disk space | 🚧 |
 | 0W1 | [Windows Basics: Accounts, Remote Desktop, Monitoring](0%20-%20Trainee/0W1%20Windows%20Basics.md) | **WIN** · MON · SEC | Windows editions · Settings vs Control Panel · local users and groups · administrator vs standard user · RDP settings and Network Level Authentication · Task Manager and Resource Monitor · where Windows keeps programs and user data | Static IP, standard user and separate admin account, RDP with NLA for a non-admin user, a performance baseline | 🚧 |
-| 0N1 | How Networks Work | **NET** | IP address, subnet mask, gateway, DNS server · public vs private addresses · your home router and Wi-Fi · what happens when you open a website · `ipconfig`/`ip a`, `ping`, `traceroute`/`tracert`, `nslookup` | A diagram of your home network and lab, traced from your laptop to a website | 📋 |
-| 0A1 | Your First Script and Your First Backup | **AUT** · MON | What a script is · shebang and `chmod +x` · variables and arguments · `tar` and `rsync` · why backups matter · the 3-2-1 rule · checking a backup | A Bash script that backs up a folder from one VM to another | 📋 |
-| 0S1 | Staying Safe | **SEC** · IAM | Strong passwords and passphrases · password managers · 2FA and authenticator apps · OS and app updates · phishing: how to spot it · antivirus and Windows Defender basics | 2FA on your own accounts, updates on all VMs, a phishing checklist | 📋 |
-| 0O1 | How IT Support Works | **OPS** | Helpdesk, Tier 1–3 and escalation · what a ticket is · writing a good ticket · documenting your work · asking for help well | Three well-written tickets for problems you met in your lab, a lab README | 📋 |
-| **0X** | **Capstone: your documented home lab** | All | Linux and Windows VMs reachable over SSH (keys only) and RDP · static IP · backup script · lab README with naming scheme, network diagram and password database | The lab you use for the rest of the course | 📋 |
+| 0N1 | [How Networks Work: IP, DNS, Gateway, and the Road to a Website](0%20-%20Trainee/0N1%20How%20Networks%20Work.md) | **NET** | IP address, subnet mask, gateway, DNS server · public vs private addresses · your home router and Wi-Fi · what happens when you open a website · `ipconfig`/`ip a`, `ping`, `traceroute`/`tracert`, `nslookup` | A diagram of your home network and lab, traced from your laptop to a website | 🚧 |
+| 0A1 | [Your First Script and Your First Backup](0%20-%20Trainee/0A1%20Your%20First%20Script%20and%20Your%20First%20Backup.md) | **AUT** · MON | What a script is · shebang and `chmod +x` · variables and arguments · `tar` and `rsync` · why backups matter · the 3-2-1 rule · checking a backup | A Bash script that backs up a folder from one VM to another | 🚧 |
+| 0S1 | [Staying Safe: Passwords, 2FA, Updates, Phishing, Malware](0%20-%20Trainee/0S1%20Staying%20Safe.md) | **SEC** · IAM | Strong passwords and passphrases · password managers · 2FA and authenticator apps · OS and app updates · phishing: how to spot it · antivirus and Windows Defender basics | 2FA on your own accounts, updates on all VMs, a phishing checklist | 🚧 |
+| 0O1 | [How IT Support Works: Tickets, Users, Documentation](0%20-%20Trainee/0O1%20How%20IT%20Support%20Works.md) | **OPS** | Helpdesk, Tier 1–3 and escalation · what a ticket is · writing a good ticket · documenting your work · asking for help well | Three well-written tickets for problems you met in your lab, a lab README | 🚧 |
+| **0X** | **[Capstone: your documented home lab](0%20-%20Trainee/0X%20Capstone%20-%20Your%20Documented%20Home%20Lab.md)** | All | Linux and Windows VMs reachable over SSH (keys only) and RDP · static IP · backup script · lab README with naming scheme, network diagram and password database | The lab you use for the rest of the course | 🚧 |
 
 ---
 
@@ -189,7 +189,7 @@ Every lesson of one track, from Trainee to Middle. Take them in this order to le
 
 ### N · Networking
 
-- **0N1** How Networks Work
+- **0N1** [How Networks Work: IP, DNS, Gateway, and the Road to a Website](0%20-%20Trainee/0N1%20How%20Networks%20Work.md)
 - **1N1** IP Addressing and Subnets
 - **1N2** Your Own Router with OpenWRT
 - **1N3** DNS in Practice
@@ -212,7 +212,7 @@ Every lesson of one track, from Trainee to Middle. Take them in this order to le
 
 ### A · Automation
 
-- **0A1** Your First Script and Your First Backup
+- **0A1** [Your First Script and Your First Backup](0%20-%20Trainee/0A1%20Your%20First%20Script%20and%20Your%20First%20Backup.md)
 - **1A1** Bash Scripting
 - **1A2** PowerShell Basics
 - **1A3** Git Basics
@@ -231,7 +231,7 @@ Every lesson of one track, from Trainee to Middle. Take them in this order to le
 
 ### S · Security
 
-- **0S1** Staying Safe
+- **0S1** [Staying Safe: Passwords, 2FA, Updates, Phishing, Malware](0%20-%20Trainee/0S1%20Staying%20Safe.md)
 - **1S1** Securing Endpoints
 - **2S1** Hardening and Vulnerability Scanning
 - **2S2** Endpoint Management: MDM and EDR
@@ -239,7 +239,7 @@ Every lesson of one track, from Trainee to Middle. Take them in this order to le
 
 ### O · Operations & Leadership
 
-- **0O1** How IT Support Works
+- **0O1** [How IT Support Works: Tickets, Users, Documentation](0%20-%20Trainee/0O1%20How%20IT%20Support%20Works.md)
 - **1O1** Helpdesk Like a Pro
 - **2O1** Incidents, Changes and Mentoring
 
