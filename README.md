@@ -108,7 +108,7 @@ The full list of lessons, with topics and a lessons × tracks matrix, is in **[C
 
 | Level | Lessons | Status |
 |---|---|---|
-| 0 · Trainee | 8 lessons + capstone | 🚧 All 8 lessons and the capstone drafted, in review |
+| 0 · Trainee | 8 lessons + capstone | ✅ 0C1, 0L1 ready · 🚧 0L2, 0W1, 0N1, 0A1, 0S1, 0O1 and the 0X capstone in review |
 | 1 · Junior | 17 lessons in 6 modules + capstone | 📋 Planned |
 | 2 · Middle | 23 lessons in 7 modules + capstone | 📋 Planned |
 | **Cybersecurity branch** (blue team & red team, starting from Middle) | To be designed | 📋 Planned for the future |
