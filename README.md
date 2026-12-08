@@ -8,7 +8,7 @@ Every level matches a real job grade: **Trainee → Junior → Middle**. Every l
 
 ## Start here: how to go through the course
 
-1. **Check your computer.** You need a computer that can run virtual machines: see [What you need](#who-this-is-for).
+1. **Check your computer and set up your tools.** You need a computer that can run virtual machines: see [What you need](#who-this-is-for). Then set up your everyday tools with the short [Toolkit](Toolkit/README.md) guides: a password database ([KeePassXC](Toolkit/T1%20KeePassXC%20-%20Your%20Password%20Database.md)), a lab notebook ([Obsidian](Toolkit/T2%20Obsidian%20-%20Your%20Lab%20Notebook.md)), your [terminal and remote access](Toolkit/T3%20Terminal%20and%20Remote%20Access.md) and [network diagrams](Toolkit/T5%20draw.io%20-%20Network%20Diagrams.md). The other Toolkit guides come later, when a lesson needs them.
 2. **Open the [Curriculum](Curriculum.md).** It lists **every lesson**, by level and by track, with its topics, what you'll build, and whether it's ready. It's your map of the course, so bookmark it.
 3. **Find your starting point.** New to IT? Start with the first lesson, [0C1 · Virtualize Everything](0%20-%20Trainee/0C1%20Virtualize%20Everything.md). Already have some experience? Check yourself against the [skills matrix](#the-skills-matrix) first.
 4. **Take the lessons of a level in order.** They build on each other: each one uses the lab from the ones before. Level 0 goes **0C1 → 0L1 → 0L2 → 0W1 → 0N1 → 0A1 → 0S1 → 0O1 → 0X capstone**.
@@ -137,6 +137,7 @@ The **full list of lessons**, with topics, status and a lessons × tracks matrix
 | 0 · Trainee | 8 lessons + capstone | ✅ 0C1, 0L1 ready · 🚧 0L2, 0W1, 0N1, 0A1, 0S1, 0O1 and the 0X capstone in review |
 | 1 · Junior | 17 lessons in 6 modules + capstone | 📋 Planned |
 | 2 · Middle | 23 lessons in 7 modules + capstone | 📋 Planned |
+| Toolkit | 8 setup guides for everyday tools | 🚧 In review |
 | Extra Labs · VirtualBox Power Tools | 7 optional labs | 🚧 In review |
 | **Cybersecurity branch** (blue team & red team, starting from Middle) | To be designed | 📋 Planned for the future |
 
@@ -154,6 +155,7 @@ zero-to-hero/
 │   └── …
 ├── 1 - Junior/            ← coming
 ├── 2 - Middle/            ← coming
+├── Toolkit/               ← setup guides for everyday tools: KeePassXC, Obsidian, VS Code, Wireshark…
 ├── Extra Labs/            ← optional labs: troubleshooting, templates, router VM, Proxmox…
 ├── Curriculum.md          ← all lessons, by level and by track
 └── LICENSE.md             ← what you may and may not do with the course

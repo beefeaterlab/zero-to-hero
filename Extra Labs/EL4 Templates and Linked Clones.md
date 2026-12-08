@@ -215,7 +215,7 @@ Sysprep may fail if the VM has Microsoft Store app updates installed for one use
 
 | Trick | What it does |
 |---|---|
-| `VBoxManage showvminfo lab-ubu-03 \| grep -i 'snapshot\|\.vdi'` | Shows the differencing disk and which snapshot it hangs from |
+| `VBoxManage showvminfo lab-ubu-03 \| grep -iE 'snapshot\|\.vdi'` | Shows the differencing disk and which snapshot it hangs from |
 | **File → Tools → Media** | The tree of disks: the template's disk, with each clone's differencing disk under it |
 | `--options link,keepallmacs` | Keeps the template's MACs. Almost never what you want: use only for a replacement VM |
 | `VBoxManage clonevm … --mode all` | A full clone with all snapshots, for archiving |

@@ -164,6 +164,23 @@ From a working office to an automated, observable and secure one that you own en
 
 ---
 
+## Toolkit · The Tools You Use Every Day
+
+Short setup guides for tools used throughout the course. Do T1, T2, T3 and T5 before or together with 0C1, the others when needed. Overview: [Toolkit](Toolkit/README.md).
+
+| ID | Guide | What you get | When | Status |
+|---|---|---|---|---|
+| T1 | [KeePassXC: Your Password Database](Toolkit/T1%20KeePassXC%20-%20Your%20Password%20Database.md) | A lab password database: groups, generated passwords, auto-lock, Auto-Type and browser add-on, tested backup | Before 0C1 | 🚧 |
+| T2 | [Obsidian: Your Lab Notebook](Toolkit/T2%20Obsidian%20-%20Your%20Lab%20Notebook.md) | A Markdown notes vault: lab docs, lesson notes, runbooks, daily log, templates, GitHub-friendly links | Before 0C1 | 🚧 |
+| T3 | [Your Terminal and Remote Access](Toolkit/T3%20Terminal%20and%20Remote%20Access.md) | Windows Terminal and PowerShell 7, SSH config file, RDP clients, `scp` and WinSCP, checksums | With 0C1 and 0L1 | 🚧 |
+| T4 | [VS Code: Your Editor for Scripts and Configs](Toolkit/T4%20VS%20Code%20-%20Your%20Editor%20for%20Scripts%20and%20Configs.md) | Extensions for Bash, ShellCheck, PowerShell and YAML, Linux line endings, Remote - SSH | Before 0A1 | 🚧 |
+| T5 | [draw.io: Network Diagrams](Toolkit/T5%20draw.io%20-%20Network%20Diagrams.md) | Network diagram conventions, editable SVG for GitHub and notes | With 0C1 and 0N1 | 🚧 |
+| T6 | [Wireshark: Seeing Network Traffic](Toolkit/T6%20Wireshark%20-%20Seeing%20Network%20Traffic.md) | Capturing, display and capture filters, ARP, DNS, TCP handshake, HTTP vs HTTPS, VM traffic behind NAT | After 0N1 | 🚧 |
+| T7 | [Sysinternals: The Windows Admin Toolbox](Toolkit/T7%20Sysinternals%20-%20The%20Windows%20Admin%20Toolbox.md) | Process Explorer, Autoruns with a baseline, TCPView, Process Monitor, PsExec, BgInfo | After 0W1 | 🚧 |
+| T8 | [Bootable USB Drives](Toolkit/T8%20Bootable%20USB%20Drives.md) | Verified ISOs, Rufus and `dd`, boot menu, UEFI and Secure Boot, live rescue system | Before 1C1 | 🚧 |
+
+---
+
 ## Extra Labs · VirtualBox Power Tools
 
 Optional, problem-based labs for your home lab. No lesson depends on them. Each one solves a problem you're likely to meet, from start to finish, with checks, a break-fix exercise and links to the official VirtualBox documentation. Overview: [Extra Labs](Extra%20Labs/README.md).
