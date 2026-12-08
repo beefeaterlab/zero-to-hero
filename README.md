@@ -6,6 +6,27 @@ Every level matches a real job grade: **Trainee → Junior → Middle**. Every l
 
 > 🚧 **Work in progress.** Lessons are published level by level. See the [Roadmap](#roadmap) for what's ready, and ⭐ star or 👁 watch the repository to follow new lessons.
 
+## Start here: how to go through the course
+
+1. **Check your computer.** You need a computer that can run virtual machines: see [What you need](#who-this-is-for).
+2. **Open the [Curriculum](Curriculum.md).** It lists **every lesson**, by level and by track, with its topics, what you'll build, and whether it's ready. It's your map of the course, so bookmark it.
+3. **Find your starting point.** New to IT? Start with the first lesson, [0C1 · Virtualize Everything](0%20-%20Trainee/0C1%20Virtualize%20Everything.md). Already have some experience? Check yourself against the [skills matrix](#the-skills-matrix) first.
+4. **Take the lessons of a level in order.** They build on each other: each one uses the lab from the ones before. Level 0 goes **0C1 → 0L1 → 0L2 → 0W1 → 0N1 → 0A1 → 0S1 → 0O1 → 0X capstone**.
+5. **Go through each lesson from top to bottom:**
+   - Check the header: how long it takes and what you need.
+   - Do the **Before you start** self-check.
+   - Read the **Theory**.
+   - Build the lab with the **Step-by-step guide**.
+   - Do the **Practice** tasks on your own, until everything under **Done when** is true.
+   - Answer the **Q&A** without looking back.
+   - Take a snapshot of your VMs named after the lesson, for example `0L1-done`, so you can always return to a working lab.
+6. **Keep your lab notes.** You start a lab document in 0C1 and add to it in every lesson. By the end of Level 0 it's your lab README, and something you can show at a job interview.
+7. **When you get stuck:** read the lesson's **Troubleshooting** section first, then the [Extra Labs](Extra%20Labs/README.md) (EL1 covers VirtualBox problems). If you think the lesson itself is wrong, open an issue.
+8. **Finish each level with its capstone project.** Then move on to the next level.
+9. **Take the [Extra Labs](Extra%20Labs/README.md) whenever they're useful.** They're optional, and each one solves a practical problem, from a computer with only 8 GB of RAM to running Proxmox without a spare PC.
+
+**Pace:** a lesson takes **6–10 hours**: theory plus practice. Each lesson's header gives its own estimate. With a few evenings a week, plan for 1–2 weeks per lesson. Going slower and finishing the practice is better than going fast and skipping it.
+
 ---
 
 ## Who this is for
@@ -60,11 +81,16 @@ The course covers nine tracks, each one deeper at every level. At Level 0, Ident
 
 ### Every lesson has the same structure
 
-1. **Theory:** written for this course, with links only to official vendor documentation (VirtualBox, Ubuntu, Microsoft…), never to blogs or videos that can disappear or change.
-2. **Practice:** hands-on tasks in your lab.
-3. **Q&A:** questions to check you really understood.
-4. **Extra tasks:** optional, for those who want to go deeper.
-5. **Tips and Tricks (TaT):** time-saving shortcuts, fun facts, a few things to try just for fun, and **how to talk about this lab in a job interview**, with example answers to typical questions.
+1. **Header and objective:** time, prerequisites, what you need, and what you'll have at the end.
+2. **Before you start:** a short self-check, so you know you're ready.
+3. **Theory:** written for this course, with links only to official vendor documentation (VirtualBox, Ubuntu, Microsoft…), never to blogs or videos that can disappear or change.
+4. **Step-by-step guide:** exactly how to build that lesson's lab, click by click and command by command.
+5. **Practice:** tasks you do on your own, with a **Done when** checklist.
+6. **Q&A** and a **discussion question:** to check you really understood.
+7. **Extra tasks:** optional, for those who want to go deeper.
+8. **Tips and Tricks (TaT):** time-saving shortcuts, fun facts, a few things to try just for fun, and **how to talk about this lab in a job interview**, with example answers to typical questions.
+9. **Troubleshooting:** the problems learners usually meet, and how to fix them.
+10. **Answer key (for mentors):** answers to the Q&A. Try the questions yourself before you look.
 
 ### Every level ends with
 
@@ -104,7 +130,7 @@ What each grade means in each track. Use it as a study plan, or to find your cur
 
 ## Roadmap
 
-The full list of lessons, with topics and a lessons × tracks matrix, is in **[Curriculum.md](Curriculum.md)**.
+The **full list of lessons**, with topics, status and a lessons × tracks matrix, is in **[Curriculum.md](Curriculum.md)**.
 
 | Level | Lessons | Status |
 |---|---|---|
