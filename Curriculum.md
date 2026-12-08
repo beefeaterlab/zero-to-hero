@@ -164,6 +164,22 @@ From a working office to an automated, observable and secure one that you own en
 
 ---
 
+## Extra Labs · VirtualBox Power Tools
+
+Optional, problem-based labs for your home lab. No lesson depends on them. Each one solves a problem you're likely to meet, from start to finish, with checks, a break-fix exercise and links to the official VirtualBox documentation. Overview: [Extra Labs](Extra%20Labs/README.md).
+
+| ID | Lab | Solves | Best time | Status |
+|---|---|---|---|---|
+| EL1 | [When VirtualBox Fails](Extra%20Labs/EL1%20When%20VirtualBox%20Fails.md) | VMs won't start or are very slow: firmware, Hyper-V and Memory integrity, Linux kernel modules, reading `VBox.log` | When something goes wrong, or after 0C1 | 🚧 |
+| EL2 | [A Lab on 8 GB of RAM](Extra%20Labs/EL2%20A%20Lab%20on%208%20GB%20of%20RAM.md) | Too little memory: a resource budget, right-sized VMs, headless and saved state, which VMs each lesson needs | Before or during 0C1 | 🚧 |
+| EL3 | [Lab Command Center](Extra%20Labs/EL3%20Lab%20Command%20Center.md) | Too much clicking: one script on the host to start, stop, snapshot and check the whole lab | After 0L2 or 0A1 | 🚧 |
+| EL4 | [Templates and Linked Clones](Extra%20Labs/EL4%20Templates%20and%20Linked%20Clones.md) | Slow VM installs: a generalized Ubuntu template, linked clones in seconds, Sysprep for Windows | After 0L1 | 🚧 |
+| EL5 | [Moving and Resizing VMs](Extra%20Labs/EL5%20Moving%20and%20Resizing%20VMs.md) | Full disks and new computers: growing disks and LVM, compacting, OVA export and import, moving VMs | When you need it | 🚧 |
+| EL6 | [A Router VM and a Small Office Network](Extra%20Labs/EL6%20A%20Router%20VM%20and%20a%20Small%20Office%20Network.md) | A real office network: a Linux router with routing, NAT, firewall (nftables), DHCP and DNS (dnsmasq), jump host | After 0N1 | 🚧 |
+| EL7 | [Proxmox Inside VirtualBox](Extra%20Labs/EL7%20Proxmox%20Inside%20VirtualBox.md) | No spare PC for Level 1: Proxmox VE nested in VirtualBox, with a container and a VM inside | Before 1C1 | 🚧 |
+
+---
+
 ## Lessons by track
 
 Every lesson of one track, from Trainee to Middle. Take them in this order to learn one topic from the beginning. Some lessons also build on lessons from other tracks (for example, 1W1 runs on the Proxmox server from 1C1): the level tables above show the full recommended order.

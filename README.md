@@ -111,6 +111,7 @@ The full list of lessons, with topics and a lessons × tracks matrix, is in **[C
 | 0 · Trainee | 8 lessons + capstone | ✅ 0C1, 0L1 ready · 🚧 0L2, 0W1, 0N1, 0A1, 0S1, 0O1 and the 0X capstone in review |
 | 1 · Junior | 17 lessons in 6 modules + capstone | 📋 Planned |
 | 2 · Middle | 23 lessons in 7 modules + capstone | 📋 Planned |
+| Extra Labs · VirtualBox Power Tools | 7 optional labs | 🚧 In review |
 | **Cybersecurity branch** (blue team & red team, starting from Middle) | To be designed | 📋 Planned for the future |
 
 ✅ Ready · 🚧 In progress · 📋 Planned
@@ -127,6 +128,7 @@ zero-to-hero/
 │   └── …
 ├── 1 - Junior/            ← coming
 ├── 2 - Middle/            ← coming
+├── Extra Labs/            ← optional labs: troubleshooting, templates, router VM, Proxmox…
 ├── Curriculum.md          ← all lessons, by level and by track
 └── LICENSE.md             ← what you may and may not do with the course
 ```
