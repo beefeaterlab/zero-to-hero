@@ -178,6 +178,8 @@ Short setup guides for tools used throughout the course. Do T1, T2, T3 and T5 be
 | T6 | [Wireshark: Seeing Network Traffic](Toolkit/T6%20Wireshark%20-%20Seeing%20Network%20Traffic.md) | Capturing, display and capture filters, ARP, DNS, TCP handshake, HTTP vs HTTPS, VM traffic behind NAT | After 0N1 | 🚧 |
 | T7 | [Sysinternals: The Windows Admin Toolbox](Toolkit/T7%20Sysinternals%20-%20The%20Windows%20Admin%20Toolbox.md) | Process Explorer, Autoruns with a baseline, TCPView, Process Monitor, PsExec, BgInfo | After 0W1 | 🚧 |
 | T8 | [Bootable USB Drives](Toolkit/T8%20Bootable%20USB%20Drives.md) | Verified ISOs, Rufus and `dd`, boot menu, UEFI and Secure Boot, live rescue system | Before 1C1 | 🚧 |
+| T9 | [nmap: What's Listening on Your Network](Toolkit/T9%20nmap%20-%20What%20Is%20Listening%20on%20Your%20Network.md) | Host discovery, port states (open, closed, filtered), service versions, `ss` vs nmap, firewall checks, saved scans and `ndiff` | After 0S1 | 🚧 |
+| T10 | GNS3: Network Labs | Optional: emulated networks of several routers and switches, VLANs, trunks and routing between sites. For learners heading towards network engineering | With 2N1 | 📋 |
 
 ---
 

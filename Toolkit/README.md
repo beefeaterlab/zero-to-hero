@@ -18,6 +18,9 @@ The lessons explain **why** (why a password manager, why documentation). The Too
 | T6 | [Wireshark: Seeing Network Traffic](T6%20Wireshark%20-%20Seeing%20Network%20Traffic.md) | Captures of ARP, DNS, TCP, HTTP and HTTPS, and the filters to read them | After 0N1, Levels 1–2 | 1–1.5 h |
 | T7 | [Sysinternals: The Windows Admin Toolbox](T7%20Sysinternals%20-%20The%20Windows%20Admin%20Toolbox.md) | Process Explorer, Autoruns, TCPView, Process Monitor, PsExec and BgInfo on your Windows VM | After 0W1, Levels 1–2 | 1–1.5 h |
 | T8 | [Bootable USB Drives](T8%20Bootable%20USB%20Drives.md) | A verified installer or rescue USB stick, and how to boot a real computer from it | Before 1C1 (spare PC) | 30–45 min |
+| T9 | [nmap: What's Listening on Your Network](T9%20nmap%20-%20What%20Is%20Listening%20on%20Your%20Network.md) | Hosts on your network, open, closed and filtered ports, firewall checks from outside, saved scans to compare | After 0S1, with every firewall change | 1–1.5 h |
+
+**Planned:** a GNS3 guide for building networks of many routers and switches, written together with the Level 2 networking lessons (2N1). For learners heading towards network engineering.
 
 ## Tools taught inside the lessons
 

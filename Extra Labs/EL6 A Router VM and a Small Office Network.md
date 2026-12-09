@@ -264,6 +264,26 @@ sudo tcpdump -ni enp0s3 icmp        # the WAN side: source 10.0.2.15, the NAT in
 
 On the client, `ping -c 3 ubuntu.com`. The same packets appear on both sides with **different source addresses**. That's NAT, seen with your own eyes.
 
+### Step 9: Check the firewall from both sides
+
+A firewall you haven't tested is a firewall you hope works. Check it with nmap ([T9](../Toolkit/T9%20nmap%20-%20What%20Is%20Listening%20on%20Your%20Network.md)).
+
+From your **host** (the management side):
+
+```bash
+sudo nmap -Pn 192.168.56.30           # expect: 22/tcp open, everything else filtered
+```
+
+From **`lab-ofc-01`** (the office side), after `sudo apt install -y nmap`:
+
+```bash
+sudo nmap -Pn 10.10.10.1              # expect: 53/tcp open (DNS), 22/tcp filtered
+sudo nmap -sU -p 53,67 10.10.10.1     # DNS and DHCP over UDP
+sudo nmap -sn 192.168.56.0/24         # the management network: only the router itself (.30) answers ping
+```
+
+Compare each result with your `nftables.conf`. Every open port must match a rule you wrote on purpose.
+
 ---
 
 ## Check that it works
@@ -273,6 +293,7 @@ On the client, `ping -c 3 ubuntu.com`. The same packets appear on both sides wit
 - [ ] `lab-rtr-01` survives a reboot with everything working (routing, NAT, DHCP, DNS).
 - [ ] `ssh lab-ofc-01` from the host works through the jump host.
 - [ ] You have the `tcpdump` output showing the address change, and a diagram of the network in your lab docs.
+- [ ] nmap from the host shows only SSH open on `192.168.56.30`, and from the office client nothing on the management network answers except the router itself.
 
 ## Break it on purpose
 
