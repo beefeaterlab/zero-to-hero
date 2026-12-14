@@ -63,14 +63,14 @@ Already comfortable with VMs, SSH and IP addresses? Check yourself against the [
 
 Employers don't tell grades apart only by the tools someone knows. They look at **how independently** you work and **how much you are responsible for**. Knowing Ansible doesn't make you Middle if you still need someone to tell you what to automate.
 
-|                        | 0 · Trainee                                         | 1 · Junior                                                        | 2 · Middle                                                                  |
-| ---------------------- | --------------------------------------------------- | ----------------------------------------------------------------- | --------------------------------------------------------------------------- |
-| **Independence**       | Learns with step-by-step instructions and a mentor  | Does well-defined tasks alone, follows runbooks, escalates the rest | Owns a service end to end and decides how to run it; asks for help on design, not on steps |
-| **Scope**              | Own lab                                             | Tickets: single users, computers and accounts                     | A whole service or system (mail, network, backups, a cluster)               |
-| **Typical problem**    | "How do I do this?"                                 | "This is broken, and the fix is in the runbook"                   | "This is broken and nobody knows why" / "This has to be automated"          |
-| **Output**             | A working lab and notes                             | Closed tickets, updated runbooks                                  | Working services, automation, documentation others can use                  |
-| **When stuck**         | Asks right away                                     | Searches, tries, then escalates with details                      | Finds the root cause; escalates decisions, not problems                     |
-| **Typical experience** | 0                                                   | 0–2 years                                                         | 2–5 years                                                                   |
+|                        | 0 · Trainee                                        | 1 · Junior                                                          | 2 · Middle                                                                                 |
+| ---------------------- | -------------------------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| **Independence**       | Learns with step-by-step instructions and a mentor | Does well-defined tasks alone, follows runbooks, escalates the rest | Owns a service end to end and decides how to run it; asks for help on design, not on steps |
+| **Scope**              | Own lab                                            | Tickets: single users, computers and accounts                       | A whole service or system (mail, network, backups, a cluster)                              |
+| **Typical problem**    | "How do I do this?"                                | "This is broken, and the fix is in the runbook"                     | "This is broken and nobody knows why" / "This has to be automated"                         |
+| **Output**             | A working lab and notes                            | Closed tickets, updated runbooks                                    | Working services, automation, documentation others can use                                 |
+| **When stuck**         | Asks right away                                    | Searches, tries, then escalates with details                        | Finds the root cause; escalates decisions, not problems                                    |
+| **Typical experience** | 0                                                  | 0–2 years                                                           | 2–5 years                                                                                  |
 
 
 ### Tracks
@@ -137,7 +137,7 @@ The **full list of lessons**, with topics, status and a lessons × tracks matrix
 | 0 · Trainee | 8 lessons + capstone | ✅ 0C1, 0L1 ready · 🚧 0L2, 0W1, 0N1, 0A1, 0S1, 0O1 and the 0X capstone in review |
 | 1 · Junior | 17 lessons in 6 modules + capstone | 📋 Planned |
 | 2 · Middle | 23 lessons in 7 modules + capstone | 📋 Planned |
-| Toolkit | 9 setup guides for everyday tools (+ GNS3 planned) | 🚧 In review |
+| Toolkit | 11 setup guides for everyday tools (+ GNS3 planned) | 🚧 In review |
 | Extra Labs · VirtualBox Power Tools | 7 optional labs | 🚧 In review |
 | **Cybersecurity branch** (blue team & red team, starting from Middle) | To be designed | 📋 Planned for the future |
 
@@ -155,10 +155,11 @@ zero-to-hero/
 │   └── …
 ├── 1 - Junior/            ← coming
 ├── 2 - Middle/            ← coming
-├── Toolkit/               ← setup guides for everyday tools: KeePassXC, Obsidian, VS Code, Wireshark, nmap…
+├── Toolkit/               ← setup guides for everyday tools: KeePassXC, Obsidian, VS Code, Wireshark, nmap, VeraCrypt, Ventoy…
 ├── Extra Labs/            ← optional labs: troubleshooting, templates, router VM, Proxmox…
 ├── Curriculum.md          ← all lessons, by level and by track
-└── LICENSE.md             ← what you may and may not do with the course
+├── CONTRIBUTING.md        ← how to help: fixes, new labs, translations
+└── LICENSE.md             ← CC BY-SA 4.0 for content, MIT for code
 ```
 
 Lesson files are named by their ID: **level + track letter + number**. For example, **1W2** is the second Windows lesson of the Junior level. To study one topic from the beginning, take all lessons with the same letter in order, for example `0L1 → 0L2 → 1L1 → …` for Linux. See [Curriculum.md](Curriculum.md#lessons-by-track).
@@ -179,21 +180,21 @@ I'm **beefeater**, an IT infrastructure and security lead with **over 15 years**
 ## Contact
 
 - **Questions, mistakes, ideas:** open an issue in this repository, so everyone can see the answer.
-- **Permissions, cooperation and anything private:** [beefeaterlab@gmail.com](mailto:beefeaterlab@gmail.com)
+- **Cooperation and anything private:** [beefeaterlab@gmail.com](mailto:beefeaterlab@gmail.com)
 
 ## Contributing
 
-Found a mistake or have an idea for a lesson? Open an issue or a pull request.
+This course is meant to grow as a community of learners, mentors and working admins sharing what they know, for free. Found a mistake, got stuck on a step, or have an idea for a lesson? Open an issue or a pull request. Small fixes are welcome directly, bigger ideas start with an issue.
 
-By contributing, you confirm the text or code is your own work, and you allow the author to use, change and publish it as part of the course. See [LICENSE.md](LICENSE.md#5-contributions).
+Read [CONTRIBUTING.md](CONTRIBUTING.md) for the ways to help, the style rules and how your contribution is licensed.
 
 ## License
 
-© 2026 beefeater. The course is **free to use, but it is not open source**.
+© 2026 beefeater. The course is **free and open**: share it, translate it, use it to train your team, as long as you credit it and keep it open.
 
 | What | License | In short |
 |---|---|---|
-| **Lessons, text, diagrams, questions** | All rights reserved | Free to read and use for your own learning. Copying, republishing, translating, adapting, or using it in other courses or training (paid or free) needs written permission |
+| **Lessons, text, diagrams, questions** | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | Share and adapt freely, also in your own courses and training. Credit the course with a link, and share changed versions under the same license |
 | **Commands, configs and scripts** in code blocks | MIT | Use them freely in your labs, at work and in your own projects |
 
-Full terms: [LICENSE.md](LICENSE.md). To ask for permission, email **beefeaterlab@gmail.com**.
+Full terms: [LICENSE.md](LICENSE.md).

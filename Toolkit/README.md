@@ -19,8 +19,10 @@ The lessons explain **why** (why a password manager, why documentation). The Too
 | T7 | [Sysinternals: The Windows Admin Toolbox](T7%20Sysinternals%20-%20The%20Windows%20Admin%20Toolbox.md) | Process Explorer, Autoruns, TCPView, Process Monitor, PsExec and BgInfo on your Windows VM | After 0W1, Levels 1–2 | 1–1.5 h |
 | T8 | [Bootable USB Drives](T8%20Bootable%20USB%20Drives.md) | A verified installer or rescue USB stick, and how to boot a real computer from it | Before 1C1 (spare PC) | 30–45 min |
 | T9 | [nmap: What's Listening on Your Network](T9%20nmap%20-%20What%20Is%20Listening%20on%20Your%20Network.md) | Hosts on your network, open, closed and filtered ports, firewall checks from outside, saved scans to compare | After 0S1, with every firewall change | 1–1.5 h |
+| T11 | [VeraCrypt: Encrypted Containers and Drives](T11%20VeraCrypt%20-%20Encrypted%20Containers%20and%20Drives.md) | An encrypted container for notes, scans and off-site backups, opened on Windows, macOS and Linux, from the window or a script | After 0S1, with the off-site copy in 0A1 and 0X | 45–60 min |
+| T12 | [Ventoy: Many ISOs on One USB Stick](T12%20Ventoy%20-%20Many%20ISOs%20on%20One%20USB%20Stick.md) | One stick with all your installers and rescue systems, booting with Secure Boot, updated by copying files | After T8, Levels 1–2 | 45–60 min |
 
-**Planned:** a GNS3 guide for building networks of many routers and switches, written together with the Level 2 networking lessons (2N1). For learners heading towards network engineering.
+**Planned:** T10, a GNS3 guide for building networks of many routers and switches, written together with the Level 2 networking lessons (2N1). For learners heading towards network engineering.
 
 ## Tools taught inside the lessons
 

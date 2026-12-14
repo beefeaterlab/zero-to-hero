@@ -117,6 +117,7 @@ Nothing you do in a live session is kept after a restart, unless you save it to 
 | Windows: `Shift` + **Restart** → **Use a device** | Boots from USB from inside Windows, without hunting for the boot menu key |
 | Linux: `sudo efibootmgr` | Lists and changes UEFI boot entries from a running system |
 | Windows: `diskpart` → `list disk`, `select disk N`, `clean` | Wipes a stick that Windows can no longer format after `dd`. **Select the right disk number** |
+| Many ISOs on one stick | [T12 Ventoy](T12%20Ventoy%20-%20Many%20ISOs%20on%20One%20USB%20Stick.md): install it once, then copy ISOs onto the stick and choose one from a menu at boot |
 | A test without a real PC | Most hypervisors can't boot from a physical USB stick easily. Test the ISO itself in a VM, and the stick on a real computer |
 
 ### Fun facts
