@@ -1,7 +1,5 @@
 # T11 · VeraCrypt: Encrypted Containers and Drives
 
-> 🚧 **Work in progress.** This guide is a draft under review. Content and steps may still change.
-
 | | |
 |---|---|
 | **Type** | Toolkit guide · [all Toolkit guides](README.md) |

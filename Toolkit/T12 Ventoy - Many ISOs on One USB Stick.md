@@ -1,7 +1,5 @@
 # T12 · Ventoy: Many ISOs on One USB Stick
 
-> 🚧 **Work in progress.** This guide is a draft under review. Content and steps may still change.
-
 | | |
 |---|---|
 | **Type** | Toolkit guide · [all Toolkit guides](README.md) |
