@@ -177,6 +177,8 @@ I'm **beefeater**, an IT infrastructure and security lead with **over 15 years**
 
 **Why this course?** As a team lead I build and train teams of system administrators, and I kept seeing the same gap: plenty of courses teach one tool, but few show the whole job and what separates a Junior from a Middle. This course is the plan I wish I'd had when I started.
 
+**How it's written:** I write the lessons with the help of AI tools. I choose the topics, and I review each lesson before it's marked ✅ Ready. Lessons marked 🚧 are still waiting for that review. Found a mistake? Please open an issue.
+
 ## Contact
 
 - **Questions, mistakes, ideas:** open an issue in this repository, so everyone can see the answer.
